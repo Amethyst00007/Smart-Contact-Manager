@@ -1,0 +1,25 @@
+{
+  "name": "scm",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Amethyst00007/Smart-Contact-Manager.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Amethyst00007/Smart-Contact-Manager/issues"
+  },
+  "homepage": "https://github.com/Amethyst00007/Smart-Contact-Manager#readme",
+  "devDependencies": {
+    "flowbite": "^5.0.0",
+    "tailwindcss": "^3.4.3"
+  }
+}
